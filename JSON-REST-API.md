@@ -1,0 +1,44 @@
+## Endpoints
+
+The endpoints are defined as follows. By default, all endpoints return JSON unless otherwise stated.
+
+### Projects
+* GET `/rest/projects/` Will return the latest 20 Projects by default 
+* GET `/rest/projects?limit=40` Will return the latest 40 projects
+* GET `/rest/events?limit=40&host=muenster,osnabrueck` Will return the latest 40 projects for Weitblick Muenster and Osnabrück
+* GET `/rest/projects?from_date=2019-10-01&until_date=2020-01-01&limit=30` Will return 30 projects in the specified time range
+* GET `/rest/projects/123` Project with id 123
+
+### Events
+* GET `/rest/events/` Will return the latest 20 events by default 
+* GET `/rest/events?limit=40` Will return the latest 40 events
+* GET `/rest/events?limit=40&host=muenster, osnabrueck` Will return the latest 40 events for Weitblick Muenster and Osnabrück
+* GET `/rest/events?from_date=2019-10-01&until_date=2020-01-01&limit=30` Will return 30 events in the specified time range
+* GET `/rest/events/123` Event with id 123
+
+### Blog Posts
+* GET `/rest/blog/` Will return the latest 20 blog posts by default 
+* GET `/rest/blog?limit=40` Will return the latest 40 posts
+* GET `/rest/nlog?limit=40&host=muenster,osnabrueck` Will return the latest 40 blog posts for Weitblick Muenster and Osnabrück
+* GET `/rest/blog?from_date=2019-10-01&until_date=2020-01-01&limit=30` Will return 30 posts in the specified time range
+* GET `/rest/blog/123` Blog-Post with id 123
+ 
+### News Posts
+* GET `/rest/news/` Will return the latest 20 news posts by default 
+* GET `/rest/news?limit=40` Will return the latest 40 posts
+* GET `/rest/events?limit=40&host=muenster,osnabrueck` Will return the latest 40 news posts for Weitblick Muenster and Osnabrück
+* GET `/rest/news?from_date=2019-10-01&until_date=2020-01-01&limit=30` Will return 30 posts in the specified time range
+* GET `/rest/news/123` News-Post with id 123
+
+### Hosts
+Hosts are the city associations, e.g., Weitblick Osnabrück, or Weitblick Münster
+* GET `/rest/hosts/` Will return all hosts 
+* GET `/rest/news/osnabrueck` Will return the Host Meta Data for Weitblick Osnabrück e.V.
+
+### Locations
+* GET `/rest/locations/` Will return all locations
+* GET `/rest/locations/123` Will return the location with the id 123
+
+### Addresses
+* GET `/rest/addresses` will return all addresses
+* GET `/rest/addresses/123` will return the address with the id 123
