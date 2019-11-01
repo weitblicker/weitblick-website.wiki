@@ -14,9 +14,11 @@ The endpoints are defined as follows. By default, all endpoints return JSON unle
 * `union` Filter for a corresponding host / union, use the slag ids, e.g., `osnabrueck,muenster
 * `start` Specifies the start date, all entries after that date will be returned with respect to the other filters
 * `end` Specifies the end date, all entries before that date will be returned with respect to the other filters
-* `archive` Filters for a specific month or year, e.g., `2018` or `2017-06`.
+* `archive` Filters for a specific month or year, e.g., `2018` or `2017-06`. Only active if start or end is not set.
 * `search` Filters for a specific search value / word(s)
 * `country` Filters for countries, e.g., `de`, `en`, or `en,de`
+* `visibility` Filters for `completed` projects and for `current` projects, if not specified, all projects are returned with respect to the other filter parameters
+
 
 ### Events
 * GET `/rest/events/` Will return the latest 20 events by default 
@@ -25,12 +27,29 @@ The endpoints are defined as follows. By default, all endpoints return JSON unle
 * GET `/rest/events?start=2019-10-01&end=2020-01-01&limit=30` Will return 30 events in the specified time range
 * GET `/rest/events/123` Event with id 123
 
+#### Filter Parameters
+* `limit` Restricts the number of elements to be returned. Default is 20.
+* `union` Filter for a corresponding host / union, use the slag ids, e.g., `osnabrueck,muenster
+* `start` Specifies the start date, all entries after that date will be returned with respect to the other filters
+* `end` Specifies the end date, all entries before that date will be returned with respect to the other filters
+* `archive` Filters for a specific month or year, e.g., `2018` or `2017-06`. Only active if start or end is not set.
+* `search` Filters for a specific search value / word(s)
+
+
 ### Blog Posts
 * GET `/rest/blog/` Will return the latest 20 blog posts by default 
 * GET `/rest/blog?limit=40` Will return the latest 40 posts
 * GET `/rest/nlog?limit=40&host=muenster,osnabrueck` Will return the latest 40 blog posts for Weitblick Muenster and Osnabrück
 * GET `/rest/blog?start=2019-10-01&end=2020-01-01&limit=30` Will return 30 posts in the specified time range
 * GET `/rest/blog/123` Blog-Post with id 123
+
+#### Filter Parameters
+* `limit` Restricts the number of elements to be returned. Default is 20.
+* `union` Filter for a corresponding host / union, use the slag ids, e.g., `osnabrueck,muenster
+* `start` Specifies the start date, all entries after that date will be returned with respect to the other filters
+* `end` Specifies the end date, all entries before that date will be returned with respect to the other filters
+* `archive` Filters for a specific month or year, e.g., `2018` or `2017-06`. Only active if start or end is not set.
+* `search` Filters for a specific search value / word(s)
  
 ### News Posts
 * GET `/rest/news/` Will return the latest 20 news posts by default 
@@ -38,6 +57,14 @@ The endpoints are defined as follows. By default, all endpoints return JSON unle
 * GET `/rest/events?limit=40&host=muenster,osnabrueck` Will return the latest 40 news posts for Weitblick Muenster and Osnabrück
 * GET `/rest/news?start=2019-10-01&end=2020-01-01&limit=30` Will return 30 posts in the specified time range
 * GET `/rest/news/123` News-Post with id 123
+
+#### Filter Parameters
+* `limit` Restricts the number of elements to be returned. Default is 20.
+* `union` Filter for a corresponding host / union, use the slag ids, e.g., `osnabrueck,muenster
+* `start` Specifies the start date, all entries after that date will be returned with respect to the other filters
+* `end` Specifies the end date, all entries before that date will be returned with respect to the other filters
+* `archive` Filters for a specific month or year, e.g., `2018` or `2017-06`. Only active if start or end is not set.
+* `search` Filters for a specific search value / word(s)
 
 ### Hosts
 Hosts are the city associations, e.g., Weitblick Osnabrück, or Weitblick Münster
