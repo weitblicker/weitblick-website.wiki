@@ -5,29 +5,38 @@ The endpoints are defined as follows. By default, all endpoints return JSON unle
 ### Projects
 * GET `/rest/projects/` Will return the latest 20 Projects by default 
 * GET `/rest/projects?limit=40` Will return the latest 40 projects
-* GET `/rest/events?limit=40&host=muenster,osnabrueck` Will return the latest 40 projects for Weitblick Muenster and Osnabrück
-* GET `/rest/projects?from_date=2019-10-01&until_date=2020-01-01&limit=30` Will return 30 projects in the specified time range
+* GET `/rest/events?limit=40&union=muenster,osnabrueck` Will return the latest 40 projects for Weitblick Muenster and Osnabrück
+* GET `/rest/projects?start=2019-10-01&end=2020-01-01&limit=30` Will return 30 projects in the specified time range
 * GET `/rest/projects/123` Project with id 123
+
+#### Filter Parameters
+* `limit` Restricts the number of elements to be returned. Default is 20.
+* `union` Filter for a corresponding host / union, use the slag ids, e.g., `osnabrueck,muenster
+* `start` Specifies the start date, all entries after that date will be returned with respect to the other filters
+* `end` Specifies the end date, all entries before that date will be returned with respect to the other filters
+* `archive` Filters for a specific month or year, e.g., `2018` or `2017-06`.
+* `search` Filters for a specific search value / word(s)
+* `country` Filters for countries, e.g., `de`, `en`, or `en,de`
 
 ### Events
 * GET `/rest/events/` Will return the latest 20 events by default 
 * GET `/rest/events?limit=40` Will return the latest 40 events
 * GET `/rest/events?limit=40&host=muenster, osnabrueck` Will return the latest 40 events for Weitblick Muenster and Osnabrück
-* GET `/rest/events?from_date=2019-10-01&until_date=2020-01-01&limit=30` Will return 30 events in the specified time range
+* GET `/rest/events?start=2019-10-01&end=2020-01-01&limit=30` Will return 30 events in the specified time range
 * GET `/rest/events/123` Event with id 123
 
 ### Blog Posts
 * GET `/rest/blog/` Will return the latest 20 blog posts by default 
 * GET `/rest/blog?limit=40` Will return the latest 40 posts
 * GET `/rest/nlog?limit=40&host=muenster,osnabrueck` Will return the latest 40 blog posts for Weitblick Muenster and Osnabrück
-* GET `/rest/blog?from_date=2019-10-01&until_date=2020-01-01&limit=30` Will return 30 posts in the specified time range
+* GET `/rest/blog?start=2019-10-01&end=2020-01-01&limit=30` Will return 30 posts in the specified time range
 * GET `/rest/blog/123` Blog-Post with id 123
  
 ### News Posts
 * GET `/rest/news/` Will return the latest 20 news posts by default 
 * GET `/rest/news?limit=40` Will return the latest 40 posts
 * GET `/rest/events?limit=40&host=muenster,osnabrueck` Will return the latest 40 news posts for Weitblick Muenster and Osnabrück
-* GET `/rest/news?from_date=2019-10-01&until_date=2020-01-01&limit=30` Will return 30 posts in the specified time range
+* GET `/rest/news?start=2019-10-01&end=2020-01-01&limit=30` Will return 30 posts in the specified time range
 * GET `/rest/news/123` News-Post with id 123
 
 ### Hosts
