@@ -188,3 +188,128 @@ Returns UserModel fields.
     "last_name": "{{ last name }}"
 }
 ```
+
+### Cycle
+
+#### Cycle Donations
+* GET `/rest/cycle/donations/` 
+
+Returns the cycle donation objects structured as follows:
+
+```
+[
+    {
+        "id": "1",
+        "projects": [
+            {
+                "project": 1,
+                "cycle_donation": 1,
+                "current_amount": 100.0,
+                "goal_amount": 10000.0,
+                "finished": false
+            }
+        ],
+        "partner": 1,
+        "logo": "/media/WeitblickOsnabrueckLogo.png",
+        "name": "Fahren von Weitblick Osnabrück",
+        "description": "Test Beschreibung",
+        "goal_amount": 10000.0,
+        "rate_euro_km": 0.1
+    }
+]
+```
+
+#### Cycle Segment
+* POST `/rest/cycle/segment/` adds a cycle segment for a user.
+
+**Request**
+The request should contain the following JSON structure:
+```
+{
+    "start": "2019-10-01T07:08:04Z",
+    "end": "2019-10-01T07:08:14Z",
+    "distance": 0.16,
+    "project": 1,
+    "tour": 0,
+    "token":"{{ token / key }}"
+}
+```
+
+**Response**
+
+```
+{
+    "tour": 0,
+    "project": {
+        "id": "1",
+        "hosts": [
+            "osnabrueck"
+        ],
+        "cycle": [
+            {
+                "project": 1,
+                "cycle_donation": 1,
+                "current_amount": 100.016,
+                "goal_amount": 10000.0,
+                "finished": false
+            }
+        ]
+    },
+    "finished": false,
+    "euro": 0.016,
+    "km": 0.16
+}
+```
+
+#### Cycle Ranking
+* GET `/rest/cycle/ranking` returns the cycle ranking with user objects.
+
+Returns a list of user objects with the following content:
+```
+[
+    {
+        "username": "{{ user name }}",
+        "image": {{ user image URI }},
+        "km": {{ cycled km of user }},
+        "euro": {{ cycled amount of donations in euros }}
+    }
+]
+```
+
+#### Cycle Tours
+
+* POST `/rest/cycle/tours/`
+
+**Request**
+```
+{
+    "token": "{{ token / key }}"
+}
+```
+
+**Response**
+```
+[
+    {
+        "tour": 0,
+        "project": {
+            "id": "1",
+            "hosts": [
+                "osnabrueck"
+            ],
+            "cycle": [
+                {
+                    "project": 1,
+                    "cycle_donation": 1,
+                    "current_amount": 100.016,
+                    "goal_amount": 10000.0,
+                    "finished": false
+                }
+            ]
+        },
+        "finished": false,
+        "euro": 0.016,
+        "km": 0.16
+    }
+]
+```
