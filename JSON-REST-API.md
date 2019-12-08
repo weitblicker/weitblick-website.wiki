@@ -78,3 +78,113 @@ Hosts are the city associations, e.g., Weitblick Osnabrück, or Weitblick Münst
 ### Addresses
 * GET `/rest/addresses` will return all addresses
 * GET `/rest/addresses/123` will return the address with the id 123
+
+### Auth
+#### Login
+
+Check the credentials and return the REST Token
+if the credentials are valid and authenticated.
+
+Accept the following POST parameters: username, email, password
+Return the REST Framework Token key.
+
+* POST `/rest/auth/login/` 
+
+**Request:**
+```
+{
+    "username": "",
+    "email": "",
+    "password": ""
+}
+``` 
+**Response:**
+```
+{
+    "key": "{{ token }}"
+}
+```
+#### Logout
+* POST `/rest/auth/logout/`
+
+Logout delets the Token object assigned to the current User object.
+
+```
+{
+    "key": "{{ token }}"
+}
+```
+
+#### Change Password
+* POST `/rest/auth/password/change/`
+
+Accepts the following POST parameters: new_password1, new_password2
+Returns the success/fail message.
+
+```
+{
+    "key": "{{ token }}",
+    "old_password": "{{ old password }}",
+    "new_password1": "{{ new password 1 }}",
+    "new_password2": "{{ new password 2 }}",
+}
+```
+
+
+#### Rest Password
+* POST `/rest/auth/password/reset/`
+
+Accepts the following POST parameters: email
+Returns the success/fail message.
+
+```
+{
+    "email": "{{ email }}",
+}
+```
+
+#### Rest Confirm Password
+* POST `/rest/auth/password/reset/confirm/`
+
+Password reset e-mail link is confirmed, therefore this resets the user's password.
+Accepts the following POST parameters: token, uid, new_password1, new_password2
+Returns the success/fail message.
+
+```
+{
+    "new_password1": "{{ new password 1 }}",
+    "new_password2": "{{ new password 2 }}",
+    "uid": "{{ uid }}",
+    "token": "{{ token }}",
+}
+```
+
+#### User Details
+* GET, PUT, PATCH `/rest/auth/user/`
+
+Reads and updates UserModel fields
+Accepts GET, PUT, PATCH methods.
+Default accepted fields: username, first_name, last_name
+Default display fields: pk, username, email, first_name, last_name
+Read-only fields: pk, email
+Returns UserModel fields.
+
+**Request:**
+```
+{
+    "key": "{{ token }}"
+    "username": "{{ username }}",
+    "first_name": "{{ first name }}",
+    "last_name": "{{ last name }}"
+}
+``` 
+**Response:**
+```
+{
+    "pk": "{{ private key }}",
+    "username": "{{ username }}",
+    "email": "{{ email }}",
+    "first_name": "{{ first name }}",
+    "last_name": "{{ last name }}"
+}
+```
