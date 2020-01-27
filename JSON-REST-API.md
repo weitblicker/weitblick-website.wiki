@@ -262,14 +262,24 @@ The request should contain the following JSON structure:
 
 Returns a list of user objects with the following content:
 ```
+{
+"user_field": [
+    {
+        "username": "{{ user name }}",
+        "image": {{ user image URI }},
+        "km": {{ cycled km of user }},
+        "euro": {{ cycled amount of donations in euros }}
+    }, ...],
+"best_field":
 [
     {
         "username": "{{ user name }}",
         "image": {{ user image URI }},
         "km": {{ cycled km of user }},
         "euro": {{ cycled amount of donations in euros }}
-    }
-]
+    }, ....]
+}
+
 ```
 
 #### Cycle Tours
