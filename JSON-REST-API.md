@@ -106,25 +106,19 @@ Return the REST Framework Token key.
 ```
 #### Logout
 * POST `/rest/auth/logout/`
-
+* Header: `Authorization: Token {{ token }}`
 Logout delets the Token object assigned to the current User object.
 
-```
-{
-    "key": "{{ token }}"
-}
-```
 
 #### Change Password
 * POST `/rest/auth/password/change/`
+* Header: `Authorization: Token {{ token }}`
 
 Accepts the following POST parameters: new_password1, new_password2
 Returns the success/fail message.
 
 ```
 {
-    "key": "{{ token }}",
-    "old_password": "{{ old password }}",
     "new_password1": "{{ new password 1 }}",
     "new_password2": "{{ new password 2 }}",
 }
@@ -161,6 +155,7 @@ Returns the success/fail message.
 
 #### User Details
 * GET, PUT, PATCH `/rest/auth/user/`
+* Header: `Authorization: Token {{ token }}`
 
 Reads and updates UserModel fields
 Accepts GET, PUT, PATCH methods.
@@ -172,7 +167,6 @@ Returns UserModel fields.
 **Request:**
 ```
 {
-    "key": "{{ token }}"
     "username": "{{ username }}",
     "first_name": "{{ first name }}",
     "last_name": "{{ last name }}"
@@ -185,7 +179,8 @@ Returns UserModel fields.
     "username": "{{ username }}",
     "email": "{{ email }}",
     "first_name": "{{ first name }}",
-    "last_name": "{{ last name }}"
+    "last_name": "{{ last name }}",
+    "image": "{{ user image uri }}",
 }
 ```
 
@@ -221,6 +216,7 @@ Returns the cycle donation objects structured as follows:
 
 #### Cycle Segment
 * POST `/rest/cycle/segment/` adds a cycle segment for a user.
+* Header: `Authorization: Token {{ token }}`
 
 **Request**
 The request should contain the following JSON structure:
@@ -231,7 +227,6 @@ The request should contain the following JSON structure:
     "distance": 0.16,
     "project": 1,
     "tour": 0,
-    "token":"{{ token / key }}"
 }
 ```
 
@@ -263,6 +258,7 @@ The request should contain the following JSON structure:
 
 #### Cycle Ranking
 * GET `/rest/cycle/ranking` returns the cycle ranking with user objects.
+* Header: `Authorization: Token {{ token }}`
 
 Returns a list of user objects with the following content:
 ```
@@ -278,14 +274,9 @@ Returns a list of user objects with the following content:
 
 #### Cycle Tours
 
-* POST `/rest/cycle/tours/`
+* GET `/rest/cycle/tours/`
+* Header: `Authorization: Token {{ token }}`
 
-**Request**
-```
-{
-    "token": "{{ token / key }}"
-}
-```
 
 **Response**
 ```
