@@ -10,7 +10,7 @@ Alles zur Webseite
 
 ### Bildermanagement
 * Bilder, die durch die Upload-Funktion im Editor hochgealden werden, müssen wie die anderen Bilder in Photos behandelt werden: Union, Ersteller, Datum, etc. [git](https://github.com/weitblicker/weitblick-website/projects/1#card-34936833)
-* Profilbilder, alte Bilder sollen automatisch gelöscht werden.
+* Profilbilder, alte Bilder sollen automatisch gelöscht werden. [git](https://github.com/weitblicker/weitblick-website/issues/132#issue-545060625)
 * Bilder müssen löschbar sein
 * Fotos anderer Städte dürfen nicht von anderen Städten verwendet werden (z.b. in der Galerie Funktion)
 
