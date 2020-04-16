@@ -21,7 +21,6 @@ Alles zur Webseite
 ## Bugs
 * News, Events sollen löschbar sein - aktuell nur editierbar. [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35405675)
 * Locations können durch Admin nicht editiert werden [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35406075)
-* Auf der Projekt-Detail Seite wird die Karte (Länderumriss des jeweiligen Landes nicht angezeigt.
 * redirect für internal Sites fehlerhaft, die aktuell im Footer sind.
 * Schriftgröße springt bei integrierten Bildern
 * über Youtube eingebundene Videos passen nicht zum Frontenddesign
