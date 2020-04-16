@@ -36,7 +36,7 @@ Alles zur Webseite
 * Auf Projektseite rechts sollten auch die Projektbezogenen News zu sehen sein.
 * Weitere Wiederholungsregeln: Der wunsch, jeden ersten Dienstag im Monat. ggf. lässt sich hier eine generische Lösung, wie in Outlook serientermine, finden.
 * Priority bei allen Models unterstützen, insbesondere bei Projekten
-* Auf Team Übersichtsseite sollen die Team Fotos angezeigt werden.
+* Auf Team Übersichtsseite sollen die Team Fotos angezeigt werden. (Bene)
 
 
 # App Allgemein
