@@ -25,7 +25,7 @@ Alles zur Webseite
 * Schriftgröße springt bei integrierten Bildern
 * über Youtube eingebundene Videos passen nicht zum Frontenddesign
 * Formular für Events können derzeit von Admins der Städte nicht bearbeitet/erstellt/angezeigt werden
-
+* Die Überschriften der FAQs sind Links
 
 ## Features
 * Umlaute in Upload, Datei und Dokumente Namen zulassen
