@@ -18,11 +18,14 @@ Alles zur Webseite
 * Als Superadmin möchte ich erkennen können, welche Nutzer App-Nutzer sind
 
 ## Bugs
+* Im Impressum https://weitblicker.org/imprint/ ist der Link zu Team falsch (bitte hierhin verlinken: https://weitblicker.org/team/bundesvorstand-team/)
 * News, Events sollen löschbar sein - aktuell nur editierbar. [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35405675)
 * Locations können durch Admin nicht editiert werden [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35406075)
 * Auf der Projekt-Detail Seite wird die Karte (Länderumriss des jeweiligen Landes nicht angezeigt.
 * redirect für internal Sites fehlerhaft, die aktuell im Footer sind.
 * Schriftgröße springt bei integrierten Bildern
+
+
 ## Features
 * Umlaute in Upload, Datei und Dokumente Namen zulassen
 * Donation seite im Punkte menü hinzufügen
@@ -30,7 +33,8 @@ Alles zur Webseite
 * Auch alte Events sollen angezeigt werden und nicht im Nirvana verschwinden.
 * Auf Projektseite rechts sollten auch die Projektbezogenen News zu sehen sein.
 * Weitere Wiederholungsregeln: Der wunsch, jeden ersten Dienstag im Monat. ggf. lässt sich hier eine generische Lösung, wie in Outlook serientermine, finden.
-* Priority bei allen Models unterstützen, insbesondere bei Projekten (Wunsch von Münster mit ihren 1000 Projekten.
+* Priority bei allen Models unterstützen, insbesondere bei Projekten
+* Auf Team Übersichtsseite sollen die Team Fotos angezeigt werden.
 
 
 # App Allgemein
