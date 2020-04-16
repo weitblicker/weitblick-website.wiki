@@ -15,7 +15,7 @@ Alles zur Webseite
 * Fotos anderer Städte dürfen nicht von anderen Städten verwendet werden (z.b. in der Galerie Funktion)
 
 ### Mitgliederverwaltung
-* Bezüglich Datenschutz darf in Dropdown Auswahlfeldern (Hinzufügen von Mitgliedern in einem Team) nur die der Union zugeordnete Personen erscheinen. Aktuell wird dort alles aufgelistet (inkl. App Nutzer)
+* Bezüglich Datenschutz darf in Dropdown Auswahlfeldern (Hinzufügen von Mitgliedern in einem Team, Autorenschaft von Beiträgen, etc.) nur die der Union zugeordnete Personen erscheinen. Aktuell wird dort alles aufgelistet (inkl. App Nutzer)
 * Als Superadmin möchte ich erkennen können, welche Nutzer App-Nutzer sind
 
 ## Bugs
