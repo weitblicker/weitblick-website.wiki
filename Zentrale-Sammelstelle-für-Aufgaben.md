@@ -24,6 +24,7 @@ Alles zur Webseite
 * Auf der Projekt-Detail Seite wird die Karte (Länderumriss des jeweiligen Landes nicht angezeigt.
 * redirect für internal Sites fehlerhaft, die aktuell im Footer sind.
 * Schriftgröße springt bei integrierten Bildern
+* über Youtube eingebundene Videos passen nicht zum Frontenddesign
 
 
 ## Features
