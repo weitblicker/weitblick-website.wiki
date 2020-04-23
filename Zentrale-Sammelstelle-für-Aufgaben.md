@@ -45,7 +45,7 @@ Alles zur Webseite
 * Links in Beiträgen sind nicht anklickbar
 * Nutzer muss seinen Account selbst über die App löschen können. (Minimalziel: Hinweis in den FAQ, plus button auf der Profilseite auf dem Server. 
 ## Serverseitig
-* AGBs aktualisieren
+* AGBs aktualisieren (erledigt)
 * Die kontaktseite muss aktualisiert werden (lirum ipsum)
 * Als Super-Admin möchte ich App-Nutzer Accounts löschen können.
 * Auf der Credit Seite wird nur Text, aber keine Personen angezeigt.
