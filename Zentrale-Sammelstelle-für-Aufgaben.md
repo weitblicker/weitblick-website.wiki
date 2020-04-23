@@ -36,6 +36,10 @@ Alles zur Webseite
 * Weitere Wiederholungsregeln: Der wunsch, jeden ersten Dienstag im Monat. ggf. lässt sich hier eine generische Lösung, wie in Outlook serientermine, finden.
 * Priority bei allen Models unterstützen, insbesondere bei Projekten
 * Auf Team Übersichtsseite sollen die Team Fotos angezeigt werden. (Bene)
+* Eine weitere Kategorie im Pünktchen Menü: APROPRO. 
+* * Partner, 
+* * Spenden und 
+* * Merchandise (oder SHOP) 
 
 
 # App Allgemein
