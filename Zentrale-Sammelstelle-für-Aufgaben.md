@@ -37,9 +37,9 @@ Alles zur Webseite
 * Priority bei allen Models unterstützen, insbesondere bei Projekten
 * Auf Team Übersichtsseite sollen die Team Fotos angezeigt werden. (Bene)
 * Eine weitere Kategorie im Pünktchen Menü: APROPRO. 
-* * Partner, 
-* * Spenden und 
-* * Merchandise (oder SHOP) 
+  * Partner
+  * Spenden 
+  * Merchandise (oder SHOP) 
 
 
 # App Allgemein
