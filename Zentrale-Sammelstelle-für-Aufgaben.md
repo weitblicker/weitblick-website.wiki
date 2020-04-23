@@ -21,7 +21,7 @@ Alles zur Webseite
 ## Bugs
 * News, Events sollen löschbar sein - aktuell nur editierbar. [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35405675)
 * Locations können durch Admin nicht editiert werden [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35406075)
-* redirect für internal Sites fehlerhaft, die aktuell im Footer sind.
+* redirect für internal Sites fehlerhaft, die aktuell im Footer sind. (erledigt)
 * Schriftgröße springt bei integrierten Bildern
 * über Youtube eingebundene Videos passen nicht zum Frontenddesign
 * Formular für Events können derzeit von Admins der Städte nicht bearbeitet/erstellt/angezeigt werden
@@ -29,12 +29,10 @@ Alles zur Webseite
 
 ## Features
 * Umlaute in Upload, Datei und Dokumente Namen zulassen
-* Donation seite im Punkte menü hinzufügen
-* Partner seite im Punkte Menü hinzufügen
-* Auch alte Events sollen angezeigt werden und nicht im Nirvana verschwinden.
-* Auf Projektseite rechts sollten auch die Projektbezogenen News zu sehen sein.
+* Auch alte Events sollen angezeigt werden und nicht im Nirvana verschwinden. (Tobi H.) [git](https://github.com/weitblicker/weitblick-website/projects/1#card-36854364)
+* Auf Projektseite rechts sollten auch die Projektbezogenen News zu sehen sein. 
 * Weitere Wiederholungsregeln: Der wunsch, jeden ersten Dienstag im Monat. ggf. lässt sich hier eine generische Lösung, wie in Outlook serientermine, finden.
-* Priority bei allen Models unterstützen, insbesondere bei Projekten
+* Priority bei allen Models unterstützen, insbesondere bei Projekten (erledigt von Bene)
 * Auf Team Übersichtsseite sollen die Team Fotos angezeigt werden. (Bene)
 * Eine weitere Kategorie im Pünktchen Menü: APROPRO. 
   * Partner
