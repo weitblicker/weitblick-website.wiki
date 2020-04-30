@@ -52,4 +52,5 @@ Alles zur Webseite
 * Testnutzer aufräumen
 
 ## Android
+* Für Android 7 verfügbar machen
 ## IOS
