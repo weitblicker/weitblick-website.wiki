@@ -11,7 +11,7 @@ Alles zur Webseite
 ### Bildermanagement
 * Bilder, die durch die Upload-Funktion im Editor hochgealden werden, müssen wie die anderen Bilder in Photos behandelt werden: Union, Ersteller, Datum, etc. [git](https://github.com/weitblicker/weitblick-website/projects/1#card-34936833)
 * Profilbilder, alte Bilder sollen automatisch gelöscht werden. [git](https://github.com/weitblicker/weitblick-website/issues/132#issue-545060625)
-* Bilder müssen löschbar sein
+* ~Bilder müssen löschbar sein~ [git](https://github.com/weitblicker/weitblick-website/projects/1#card-37296962)
 * Fotos anderer Städte dürfen nicht von anderen Städten verwendet werden (z.b. in der Galerie Funktion)
 
 ### Mitgliederverwaltung
@@ -19,7 +19,7 @@ Alles zur Webseite
 * Als Superadmin möchte ich erkennen können, welche Nutzer App-Nutzer sind
 
 ## Bugs
-* News, Events sollen löschbar sein - aktuell nur editierbar. [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35405675)
+* ~News, Events sollen löschbar sein - aktuell nur editierbar.~ [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35405675) (erledigt)
 * Locations können durch Admin nicht editiert werden [git](https://github.com/weitblicker/weitblick-website/projects/1#card-35406075)
 * ~redirect für internal Sites fehlerhaft, die aktuell im Footer sind.~ (erledigt)
 * Schriftgröße springt bei integrierten Bildern
