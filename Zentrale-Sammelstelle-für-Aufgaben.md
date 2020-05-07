@@ -28,14 +28,14 @@ Alles zur Webseite
 * Die Überschriften der FAQs sind Links
 
 ## Features
-* Umlaute in Upload, Datei und Dokumente Namen zulassen
+* Umlaute in Upload, Datei und Dokumente Namen zulassen [git](https://github.com/weitblicker/weitblick-website/projects/1#card-37742855)
 * Auch alte Events sollen angezeigt werden und nicht im Nirvana verschwinden. (Tobi H.) [git](https://github.com/weitblicker/weitblick-website/projects/1#card-36854364)
 * Auf Projektseite rechts sollten auch die Projektbezogenen News zu sehen sein. 
-* Weitere Wiederholungsregeln: Der wunsch, jeden ersten Dienstag im Monat. ggf. lässt sich hier eine generische Lösung, wie in Outlook serientermine, finden.
+* Weitere Wiederholungsregeln: Der wunsch, jeden ersten Dienstag im Monat. ggf. lässt sich hier eine generische Lösung, wie in Outlook serientermine, finden. [git](https://github.com/weitblicker/weitblick-website/projects/1#card-36473676)
 * ~Priority bei allen Models unterstützen, insbesondere bei Projekten~ (erledigt von Bene)
 * ~Auf Team Übersichtsseite sollen die Team Fotos angezeigt werden.~ (erledigt von Bene)
-* Eine weitere Kategorie im Pünktchen Menü: APROPRO. 
-  * Partner
+* Eine weitere Kategorie im Pünktchen Menü: **APROPRO**
+  * Partner [git](https://github.com/weitblicker/weitblick-website/projects/1#card-37743167)
   * Spenden 
   * Merchandise (oder SHOP) 
 
