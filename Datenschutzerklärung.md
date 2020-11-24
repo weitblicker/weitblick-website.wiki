@@ -1,12 +1,12 @@
 # Externe Inhalte
 
-* highcharts
-* bootstrap
-* fontawesome
-* google fonts
-* google maps (im Backend)
+* [x] highcharts (rausgenommen)
+* [x] bootstrap (rausgenommen)
+* [x] fontawesome (rausgenommen)
+* [] google fonts
+* [] google maps (im Backend)
+* [x] Google Tag Manager (consent required)
 
 planned: 
 
-* Google Tag Manager
 * Instagram
